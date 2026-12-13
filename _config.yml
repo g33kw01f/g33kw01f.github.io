@@ -14,7 +14,7 @@ timezone: Africa/Cairo
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: 3r4p - إِبْرَاهِيم # the main title
+title: g33kw01f - إِبْرَاهِيم # the main title
 
 tagline: Cybersecurity Enthusiast # it will display as the subtitle
 
@@ -23,13 +23,13 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://3r4p.github.io"
+url: "g33kw01f.github.io"
 
 github:
-  username: 3r4p # change to your GitHub username
+  username: g33kw01f # change to your GitHub username
 
 twitter:
-  username: 3r4p__ # change to your Twitter username
+  username: L0n3lySh3ph3rd # change to your Twitter username
 
 social:
   # Change to your full name.
@@ -39,8 +39,8 @@ social:
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://x.com/3r4p__ # change to your Twitter homepage
-    - https://github.com/3r4p # change to your GitHub homepage
+    - https://x.com/L0n3lySh3ph3rd # change to your Twitter homepage
+    - https://github.com/g33kw01f # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
